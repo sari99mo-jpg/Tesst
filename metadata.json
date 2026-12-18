@@ -1,0 +1,6 @@
+{
+  "name": "ميقات",
+  "description": "تطبيق إسلامي متكامل لمواقيت الصلاة، القرآن الكريم، الخاتمة، الأذكار، القبلة، المسبحة، والمناسبات الهجرية بتصميم داكن أنيق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
